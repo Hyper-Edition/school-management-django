@@ -1,0 +1,121 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="navbar-nav">
+                <li>
+                    <h2>Admin Page</h2>
+                </li>
+                <li>
+                    <a href="{% url 'addstudent' %}">Add Student</a>
+                </li>
+                <li>
+                    <a href="{% url 'editstudent' %}">Edit Student</a>
+                </li>
+                <li>
+                    <a href="{% url 'viewstudent' %}">View Student</a>
+                </li>
+                <li>
+                    <a href="{% url 'viewteacher' %}">View Teacher</a>
+                </li>
+                <div class="log&sign">
+                    <li>
+                        <a href="{% url 'logout' %}">logout</a>
+                    </li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="section">
+        <h2>Administrator Dashboard</h2>
+        <p>
+            Welcome to the administration panel of <strong>GOVT ABD School</strong>.
+            From here, administrators can manage students, teachers, and school records.
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>Quick Actions</h3>
+
+        <div class="admin-grid">
+            <div class="admin-card">
+                <h4>Student Management</h4>
+                <p>Add new students, update details, and view student records.</p>
+                <a href="{% url 'addstudent' %}">➤ Add Student</a><br>
+                <a href="{% url 'viewstudent' %}">➤ View Students</a>
+            </div>
+
+            <div class="admin-card">
+                <h4>Teacher Management</h4>
+                <p>View registered teachers and manage staff information.</p>
+                <a href="{% url 'viewteacher' %}">➤ View Teachers</a>
+            </div>
+
+            <div class="admin-card">
+                <h4>Academic Records</h4>
+                <p>Maintain academic data, attendance, and internal records.</p>
+                <span class="disabled">Coming Soon</span>
+            </div>
+
+            <div class="admin-card">
+                <h4>Notices & Announcements</h4>
+                <p>Publish important school notices for students and staff.</p>
+                <span class="disabled">Coming Soon</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Administrative Responsibilities</h3>
+        <ul>
+            <li>Ensure accuracy of student and teacher data</li>
+            <li>Maintain confidentiality of records</li>
+            <li>Oversee smooth academic operations</li>
+            <li>Ensure compliance with school policies</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h3>System Status</h3>
+        <table>
+            <tr>
+                <th>Module</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Student Registration</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>Teacher Management</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>User Authentication</td>
+                <td>Active</td>
+            </tr>
+        </table>
+    </div>
+    
+    
+    <footer class="footer">
+        <p>&copy; 2023 GOVT ABD School. All Rights Reserved.</p>
+        <p>Follow us on social media: 
+            <a href="#" style="color: white;">Facebook</a> | 
+            <a href="#" style="color: white;">Twitter</a> | 
+            <a href="#" style="color: white;">Instagram</a>
+        </p>  
+    </footer>
+</body>
+
+</html>

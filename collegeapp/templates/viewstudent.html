@@ -1,0 +1,74 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="navbar-nav">
+                <li>
+                    <h2>View Student Details</h2>
+                </li>
+                <li>
+                    <a href="{% url 'addstudent' %}">Add Student</a>
+                </li>
+                <li>
+                    <a href="{% url 'viewstudent' %}">View Student</a>
+                </li>
+                <li>
+                    <a href="{% url 'editstudent' %}">Edit Student</a>
+                </li>
+                <li>
+                    <a href="{% url 'viewteacher' %}">View Teacher</a>
+                </li>
+                <div class="logout">
+                    <li>
+                        <a href="{% url 'logout' %}">logout</a>
+                    </li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <table border="2">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Phone no</th>
+            <th>Age</th>
+            <th>Mail</th>
+            <th>Course </th>
+            <th>Photo </th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+       {% for i in result %}
+       <tr>
+        <td>{{i.id}}</td>
+        <td>{{i.st_name}}</td>
+        <td>{{i.st_add}}</td>
+        <td>{{i.st_pho}}</td>
+        <td>{{i.st_age}}</td>
+        <td>{{i.st_gal}}</td>
+        <td>{{i.st_cou}}</td>
+        <td><img src="{{ i.st_photo.url }}" width="100" /></td>
+        <td><a href="{% url 'ed_student' i.id %}">Edit</a></td>
+        <td><a href="{% url 'student_del' i.id %}">Delete</a></td>
+       </tr>
+       {% endfor %}
+    </table>
+    </section>
+    <footer>
+
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="navbar-nav">
+                <li>
+                    <h2>GOVT ABD School</h2>
+                </li>
+                <li>
+                    <a href="{% url 'home' %}">Home</a>
+                </li>
+                <li>
+                    <a href="{% url 'contact' %}">Contact</a>
+                </li>
+                <li>
+                    <a href="{% url 'aboutus' %}">About us</a>
+                </li>
+                    <li>
+                        <a href="{% url 'login' %}">Login</a>
+                    </li>
+                    <li>
+                        <a href="{% url 'signup' %}">Sign Up</a>
+                    </li>
+            </ul>
+        </nav>
+    </header>
+  <section class="hero">
+        <h1>Welcome to GOVT ABD School</h1>
+        <p>Established in 1985, we are a premier institution dedicated to excellence in education</p>
+    </section>
+    
+    <section class="about-section">
+        <h2>About Our Institution</h2>
+        <p>GOVT ABD School is a renowned educational institution with a rich history of academic excellence spanning over three decades. Our mission is to provide quality education that empowers students to become responsible global citizens.</p>
+        
+        <h3>Our Vision</h3>
+        <p>To be a center of excellence in education that nurtures talent and fosters innovation.</p>
+        
+        <h3>Facilities</h3>
+        <ul>
+            <li>Well-equipped laboratories</li>
+            <li>Extensive library with over 10,000 books</li>
+            <li>Sports facilities including playground and indoor games</li>
+            <li>Computer lab with latest technology</li>
+            <li>Smart classrooms</li>
+        </ul>
+    </section>
+    
+    <section class="courses-section">
+        <h2>Our Programs</h2>
+        <div class="courses">
+            <div class="course-card">
+                <h3>Primary Education</h3>
+                <p>Grades 1-5 with a focus on foundational skills and holistic development.</p>
+            </div>
+            <div class="course-card">
+                <h3>Secondary Education</h3>
+                <p>Grades 6-10 following the national curriculum with STEM emphasis.</p>
+            </div>
+            <div class="course-card">
+                <h3>Higher Secondary</h3>
+                <p>Grades 11-12 with Science, Commerce, and Arts streams available.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+        <p>We'd love to hear from you. Here's how you can reach us:</p>
+        
+        <h3>Address</h3>
+        <p>GOVT ABD School<br>
+           Education Nagar, Main Road<br>
+           City - 560001<br>
+           State, Country</p>
+        
+        <h3>Contact Information</h3>
+        <p>Phone: +91 1234567890<br>
+           Email: info@govtabdschool.edu<br>
+           Fax: +91 1234567891</p>
+        
+        <h3>Office Hours</h3>
+        <p>Monday to Friday: 8:00 AM - 4:00 PM<br>
+           Saturday: 9:00 AM - 1:00 PM<br>
+           Sunday: Closed</p>
+    </section>
+    
+    <footer class="footer">
+        <p>&copy; 2023 GOVT ABD School. All Rights Reserved.</p>
+        <p>Follow us on social media: 
+            <a href="#" style="color: white;">Facebook</a> | 
+            <a href="#" style="color: white;">Twitter</a> | 
+            <a href="#" style="color: white;">Instagram</a>
+        </p>  
+    </footer>
+</body>
+
+</html>

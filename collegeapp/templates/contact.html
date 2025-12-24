@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="navbar-nav">
+                <li>
+                    <h2>Contact </h2>
+                </li>
+                <li>
+                    <a href="{% url 'home' %}">Home</a>
+                </li>
+                <li>
+                    <a href="{% url 'contact' %}">Contact</a>
+                </li>
+                <li>
+                    <a href="{% url 'aboutus' %}">About us</a>
+                </li>
+                <div class="log&sign">
+                    <li>
+                        <a href="{% url 'login' %}">Login</a>
+                    </li>
+                    <li>
+                        <a href="{% url 'signup' %}">Sign Up</a>
+                    </li>
+            </ul>
+            </div>
+        </nav>
+    </header> 
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+        <p>We'd love to hear from you. Here's how you can reach us:</p>
+        
+        <h3>Address</h3>
+        <p>GOVT ABD School<br>
+           Education Nagar, Main Road<br>
+           City - 560001<br>
+           State, Country</p>
+        
+        <h3>Contact Information</h3>
+        <p>Phone: +91 1234567890<br>
+           Email: info@govtabdschool.edu<br>
+           Fax: +91 1234567891</p>
+        
+        <h3>Office Hours</h3>
+        <p>Monday to Friday: 8:00 AM - 4:00 PM<br>
+           Saturday: 9:00 AM - 1:00 PM<br>
+           Sunday: Closed</p>
+    </section>
+    
+    <footer class="footer">
+        <p>&copy; 2023 GOVT ABD School. All Rights Reserved.</p>
+        <p>Follow us on social media: 
+            <a href="#" style="color: white;">Facebook</a> | 
+            <a href="#" style="color: white;">Twitter</a> | 
+            <a href="#" style="color: white;">Instagram</a>
+        </p>  
+    </footer>
+</body>
+
+</html>

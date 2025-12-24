@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Home</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="navbar-nav">
+                <li>
+                    <h2>GOVT ABD School</h2>
+                </li>
+                <li>
+                    <a href="{% url 'viewstudent' %}">view Student</a>
+                </li>
+                <div class="logout">
+                    <li>
+                        <a href="{% url 'logout' %}">logout</a>
+                    </li>
+                </div>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Welcome, {{ request.user.first_name }}!</h1>
+        
+        <div class="user-profile">
+                <img src="{{ st_photo.url }}" alt="Profile Photo" height="100" width="100">
+            <div class="user-details">
+                <p><strong>Name:</strong> {{ st_name }}</p>
+                <p><strong>Email:</strong> {{ sr_email }}</p>
+                <p><strong>Phone:</strong> {{ st_phone }}</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <!-- Footer content here -->
+    </footer>
+</body>
+</html>
